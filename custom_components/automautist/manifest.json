@@ -4,7 +4,7 @@
   "codeowners": ["@gowildchild"],
   "config_flow": true,
   "dependencies": ["zeroconf"],
-  "documentation": "https://github.com/gowildchild/AutoMAutist",
+  "documentation": "https://github.com/gowildchild/AutoMAutist/READNE.md",
   "integration_type": "hub",
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com",
