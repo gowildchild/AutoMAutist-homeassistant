@@ -1,0 +1,15 @@
+{
+  "domain": "automautist",
+  "name": "AutoMAutist",
+  "codeowners": ["@gowildchild"],
+  "config_flow": true,
+  "dependencies": ["zeroconf"],
+  "documentation": "https://github.com/gowildchild/AutoMAutist",
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com",
+  "version": "0.1.0",
+  "zeroconf": [
+    "_automautist._tcp.local."
+  ]
+}
