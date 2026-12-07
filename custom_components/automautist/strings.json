@@ -1,0 +1,28 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to AutoMAutist REST Server",
+        "description": "Enter the IP/hostname and port of your AutoMAutist REST Server (default 19761).",
+        "data": {
+          "host": "Host or IP address",
+          "port": "Port",
+          "token": "Optional M2M Bearer Token (ama_...)"
+        }
+      },
+      "discovery_confirm": {
+        "title": "Discovered AutoMAutist REST Server",
+        "description": "Do you want to connect Home Assistant to **{name}** (`{host}:{port}`, v{version})?",
+        "data": {
+          "token": "Optional M2M Bearer Token (ama_...)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to reach AutoMAutist REST Server at /api/discovery/."
+    },
+    "abort": {
+      "already_configured": "This AutoMAutist REST Server is already configured."
+    }
+  }
+}
