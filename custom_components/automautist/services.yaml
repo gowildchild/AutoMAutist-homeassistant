@@ -1,0 +1,48 @@
+start_task:
+  name: Start Task
+  description: Start a AutoMAutist task by slug.
+  fields:
+    slug:
+      name: Task Slug
+      required: true
+      example: "morning-meds"
+      selector:
+        text:
+
+snooze_run:
+  name: Snooze Task Run
+  description: Snooze an active AutoMAutist task by run_uuid.
+  fields:
+    run_uuid:
+      name: Run UUID
+      required: true
+      selector:
+        text:
+
+supersnooze_run:
+  name: SuperSnooze Task Run
+  description: Trigger an extended SuperSnooze pause on a AutoMAutist task.
+  fields:
+    run_uuid:
+      name: Run UUID
+      required: true
+      selector:
+        text:
+    minutes:
+      name: Pause Minutes
+      required: false
+      default: 60
+      selector:
+        number:
+          min: 1
+          max: 1440
+
+ack_run:
+  name: Acknowledge / Clear Task Run
+  description: Confirm and clear an active AutoMAutist task.
+  fields:
+    run_uuid:
+      name: Run UUID
+      required: true
+      selector:
+        text:
